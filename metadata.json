@@ -1,0 +1,6 @@
+{
+  "name": "Company X — منصة الخدمات المالية وأسعار الصرف",
+  "description": "منصة مالية عربية متكاملة لمتابعة أسعار الصرف العالمية لحظياً، محول العملات، والدورات التدريبية المتخصصة في التداول وبناء المحافظ الاستثمارية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
